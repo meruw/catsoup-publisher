@@ -15,13 +15,13 @@ For each language, link the professional Instagram account (Creator or Business)
 ## Configure your Meta app
 1. In [Meta for Developers](https://developers.facebook.com/apps/), select the Instagram content-management and Page-management use cases for your app.
 2. Under the use cases, enable `pages_show_list`, `pages_read_engagement`, `instagram_basic` and `instagram_content_publish`. For Pages managed through a business portfolio, also include `business_management`. Create a Facebook Login for Business configuration with a **user access token**, select these permissions in the configuration and copy its **configuration ID**.
-3. In **Settings → Manage credentials → Meta**, save your **App ID**, **App secret** and **Configuration ID**. Keep the secret on your PC.
+3. In **Settings → Developer credentials → Meta**, save your **App ID**, **App secret** and **Configuration ID**. Keep the secret on your PC.
 4. Select [callback hosting](https://publisher.meruw.dev/guides/meta-callback/) and register the exact saved HTTPS URL in Meta, including the final slash. Browser sign-in starts **Off**. You can host your own page or explicitly opt in to CATsoup hosting after reading the notice.
 
 ## Connect and publish
 Select **Accounts → ES → Instagram**, enter the Instagram username and sign in with Facebook. Use the same browser tab on the same computer. Verify the Instagram account that Publisher assigns, then repeat under **EN**.
 
-In Facebook's authorization screen, grant access to the business portfolios, Pages and Instagram accounts needed for your destinations. Access to every portfolio or future account is not required. Both CATsoup language accounts have been connected with access restricted to CATsoup and `business_management` included in the configuration.
+In Facebook's authorization screen, grant access to the business portfolios, Pages and Instagram accounts needed for your destinations. You don't need to give access to all your portfolios or future accounts.
 
 ## If sign-in finishes but the account is not connected
 
@@ -44,7 +44,7 @@ Review the approved video and edit its **Instagram** post. Set the Instagram row
 
 **Local draft** stays on this PC. A Facebook send streams the approved local file, requests public publication and waits for Meta's processing and publication confirmation. An uncertain result retains the Reel ID; check the Page before enabling another attempt. Publishing an Instagram Reel does not automatically create the Facebook Reel.
 
-A browser session is needed for authorization, not for each upload. App roles and Meta's access-level/review requirements still apply. The local connector does not bypass Meta approval for third-party users.
+You only need the browser to sign in, not for each upload. Meta's own review and access rules still apply to your app.
 
 Reference: [Meta's official Reels publishing collection](https://www.postman.com/meta/facebook/request/juhnm3q/4-publish-reel).
 

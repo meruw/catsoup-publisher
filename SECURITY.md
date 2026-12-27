@@ -14,7 +14,7 @@ HTTPS return page pairs a browser tab with a short-lived state and AES-GCM key. 
 protects stored user tokens and binds them to the platform, language and ID. Developer configurations are also protected with user-scoped DPAPI, bound to their provider filename.
 The UI receives account identities; refresh credentials stay in Go. Uploads revalidate approval and stage the exact hashed
 bytes; the HTTP client restricts transfer hosts and rejects redirects. Local
-receipts preserve uncertain outcomes across restarts. See [uploads](docs/guides/Uploads.md).
+receipts preserve uncertain outcomes across restarts. See [uploads in detail](docs/publisher/UPLOADS.md).
 
 Report vulnerabilities through [GitHub private vulnerability reporting](https://github.com/meruw/catsoup-publisher/security/advisories/new). Include the affected version, reproduction steps and expected impact. Remove credentials and account data from any examples.
 

@@ -12,7 +12,7 @@ Publisher can upload an approved video privately or publicly to the selected cha
 ## Set up Google
 1. In [Google Cloud](https://console.cloud.google.com/), select the project for Publisher and enable **YouTube Data API v3**.
 2. Configure the OAuth consent screen. In testing, add the Google accounts that manage your Spanish and English channels as test users.
-3. Create one OAuth client of type **Desktop app**. In **Settings → Manage credentials → YouTube**, import the downloaded JSON or enter the client ID and secret. Both channels share the client.
+3. Create one OAuth client of type **Desktop app**. In **Settings → Developer credentials → YouTube**, import the downloaded JSON or enter the client ID and secret. Both channels share the client.
 
 ## Connect ES and EN
 In **Accounts → ES → YouTube**, select **Connect → Sign in with Google**. Select the account and channel for Spanish and verify the returned channel name. Repeat under **EN** for the English channel. If the channels have similar names, open **Account details** to compare their IDs.

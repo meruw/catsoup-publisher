@@ -9,7 +9,7 @@
 - Approved, reviewed episodes support private/public YouTube uploads, TikTok inbox transfers and Instagram Reels. A private YouTube upload can become public using the same ID, with its own durable lock and recovery state. X offers free browser handoff and optional paid API sign-in and posting per language. Instagram/X draft mode stays local. TikTok Direct Post is optional, off by default, and requires a per-account video.publish grant and its individual privacy/disclosure confirmation.
 - Provider guides and the setup documentation are published on [publisher.meruw.dev](https://publisher.meruw.dev/guides/setup/). The site also serves the privacy policy, terms, optional Meta return page and TikTok verification file.
 
-The seven service and setup guides are maintained in `docs/guides/` and mirrored to the GitHub wiki. See [Contributing](../../CONTRIBUTING.md) for the sync command.
+The seven service and setup guides are maintained in `docs/guides/` and mirrored to the GitHub wiki. They explain the steps; the behavior behind them is in [uploads in detail](UPLOADS.md) and [TikTok in detail](TIKTOK.md). See [Contributing](../../CONTRIBUTING.md) for the sync command.
 
 ## Proof of concept
 
