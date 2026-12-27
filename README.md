@@ -6,7 +6,7 @@ CATsoup Publisher is a local Windows desktop app for reviewing Spanish and Engli
 
 ## Build and run (Windows x64)
 
-Publisher is a proof of concept available to build from source. Follow the [Windows setup guide](https://publisher.meruw.dev/guides/setup/) to build the app and connect your accounts. Setup installs the project's pinned Go and Node tools locally. The desktop app uses WebView2 for its interface and Python for delivery validation.
+Publisher runs the CATsoup channels: in November 2026 it sent 248 posts from 66 videos to YouTube, TikTok, Instagram and Facebook. It is available to build from source; there is no installer or signed release yet. Follow the [Windows setup guide](https://publisher.meruw.dev/guides/setup/) to build the app and connect your accounts. Setup installs the project's pinned Go and Node tools locally. The desktop app uses WebView2 for its interface and Python for delivery validation.
 
 Start with the synthetic demo or import your own [delivery package](contracts/delivery/CONTRACT.md). Publisher checks the files, previews each language and keeps publication drafts in your workspace. Uploads require approval tied to the exact video.
 
